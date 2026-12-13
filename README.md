@@ -13,7 +13,8 @@
 Автор не несет ответственности за предоставленную информацию.
 
 # Установка и использование
-Вы можете установить наше <a href="https://historydatesapp.qiaelel.ru/aplication.html">приложение</a> или использовать веб-версию проекта.
+Вы можете установить наше <a href="https://historydatesapp.qiaelel.ru/aplication.html">приложение</a> или использовать веб-версию проекта. <br>
+<a href="https://www.rustore.ru/catalog/app/ru.qiaelel.historydatesapp">Приложение в RuStore</a>
 
 # Ссылки проекта
 сам проект (https://historydatesapp.qiaelel.ru/) <br>
