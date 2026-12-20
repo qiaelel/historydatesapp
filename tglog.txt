@@ -1,3 +1,21 @@
+Обновление 1.8.1.5
+
+Добавлено большинство дат до 1977г.
+Исправлены ссылки на последние версии приложений
+Переход на новый хостинг (касается исключительно основного сервера проекта)
+
+Хотите сообщить о ошибке/добавить дат? - напишите в предложку телеграмм канала или в сообщество ВКонтакте (vk.com/historydatesapp)
+
+Ссылки:
+страница GitHub (https://github.com/qiaelel/historydatesapp)
+сам проект (https://historydatesapp.qiaelel.ru/)
+зеркало (https://qiaelel.github.io/historydatesapp)
+Сообщество ВКонтакте (http://vk.com/historydatesapp)
+Телеграмм-канал (http://t.me/historydatesapp)
+Приложение (https://historydatesapp.qiaelel.ru/aplication.html)
+
+--
+
 Обновление 1.8.1.4 & Обновление Android 1.2 & Релиз iOS 1.0
 
 Добавлено 24 даты
